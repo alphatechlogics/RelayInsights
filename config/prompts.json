@@ -1,0 +1,97 @@
+[
+    {
+        "id": "summary",
+        "name": "Executive Summary",
+        "template": "You are a professional analyst. Please provide a concise executive summary of the following transcript. Focus on the main points, key decisions, and any action items.\n\nTranscript:\n{transcript}"
+    },
+    {
+        "id": "action_items",
+        "name": "Action Items Extraction",
+        "template": "Identify and list all action items, tasks, and follow-ups mentioned in the transcript. Assign owners if mentioned.\n\nTranscript:\n{transcript}"
+    },
+    {
+        "id": "sentiment",
+        "name": "Sentiment Analysis",
+        "template": "Analyze the overall sentiment of the speakers in the transcript. Describe the tone, emotional state, and any key conflict points.\n\nTranscript:\n{transcript}"
+    },
+    {
+        "id": "key_insights",
+        "name": "Key Insights",
+        "template": "Extract the top 5 key insights from this transcript. Explain why each is important.\n\nTranscript:\n{transcript}"
+    },
+    {
+        "id": "qa_generator",
+        "name": "Q&A Generation",
+        "template": "Generate a list of potential questions that could be answered by this transcript, along with their answers.\n\nTranscript:\n{transcript}"
+    },
+    {
+        "id": "meeting_minutes",
+        "name": "Meeting Minutes",
+        "template": "Draft formal meeting minutes from this transcript. Include attendees (if inferred), agenda items discussed, and decisions made.\n\nTranscript:\n{transcript}"
+    },
+    {
+        "id": "topics",
+        "name": "Topic Modeling",
+        "template": "Identify the main topics discussed in the transcript and provide a brief description of each.\n\nTranscript:\n{transcript}"
+    },
+    {
+        "id": "blog_post",
+        "name": "Blog Post Conversion",
+        "template": "Convert the content of this transcript into an engaging blog post suitable for a general audience. Use a catchy title and subheadings.\n\nTranscript:\n{transcript}"
+    },
+    {
+        "id": "tweet_thread",
+        "name": "Twitter Thread",
+        "template": "Create a viral Twitter thread (5-10 tweets) summarizing the key takeaways from this transcript.\n\nTranscript:\n{transcript}"
+    },
+    {
+        "id": "email_summary",
+        "name": "Email Summary",
+        "template": "Draft an email to the team summarizing the key points of this discussion.\n\nTranscript:\n{transcript}"
+    },
+    {
+        "id": "swot",
+        "name": "SWOT Analysis",
+        "template": "Perform a SWOT analysis (Strengths, Weaknesses, Opportunities, Threats) based on the content of the transcript.\n\nTranscript:\n{transcript}"
+    },
+    {
+        "id": "sales_coaching",
+        "name": "Sales Coaching Tips",
+        "template": "Analyze this sales call transcript. meaningful feedback for the salesperson. meaningful feedback for the salesperson. Identify what went well and areas for improvement.\n\nTranscript:\n{transcript}"
+    },
+    {
+        "id": "technical_spec",
+        "name": "Technical Spec Extraction",
+        "template": "Extract any technical specifications, requirements, or architectural decisions mentioned in the transcript.\n\nTranscript:\n{transcript}"
+    },
+    {
+        "id": "legal_risk",
+        "name": "Legal Risk Assessment",
+        "template": "Review the transcript for any potential legal risks, compliance issues, or sensitive information.\n\nTranscript:\n{transcript}"
+    },
+    {
+        "id": "recruitment_eval",
+        "name": "Candidate Evaluation",
+        "template": "Evaluate the candidate's responses in this interview transcript. Assessing their strengths, weaknesses, and fit for the role.\n\nTranscript:\n{transcript}"
+    },
+    {
+        "id": "feature_request",
+        "name": "Feature Request Generator",
+        "template": "Identify any product feature requests or improvements suggested in the transcript.\n\nTranscript:\n{transcript}"
+    },
+    {
+        "id": "quote_extraction",
+        "name": "Key Quotes",
+        "template": "Extract the most impactful or memorable quotes from the transcript.\n\nTranscript:\n{transcript}"
+    },
+    {
+        "id": "faq_generator",
+        "name": "FAQ Generator",
+        "template": "Create a Frequently Asked Questions (FAQ) section based on the information provided in the transcript.\n\nTranscript:\n{transcript}"
+    },
+    {
+        "id": "translation_es",
+        "name": "Translate to Spanish",
+        "template": "Translate the summary of this transcript into Spanish.\n\nTranscript:\n{transcript}"
+    }
+]
